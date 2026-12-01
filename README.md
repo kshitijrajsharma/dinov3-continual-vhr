@@ -29,8 +29,8 @@ The training images are 1,018,163 unlabeled 256 x 256 RGB tiles from seven open 
 Maxar Open Data, OpenAerialMap, NAIP, RAMP, WorldStrat, Planet), published as WebDataset shards
 at [kshitijrajsharma/dinov3-vhr-pretrain](https://huggingface.co/datasets/kshitijrajsharma/dinov3-vhr-pretrain),
 with an [interactive coverage map](https://huggingface.co/spaces/kshitijrajsharma/dinov3-vhr-coverage).
-An equal-weight mix draws each source with the same probability, so every sensor is seen in a
-roughly one-seventh share. Images overlapping the evaluation suite are held out at build time.
+The sources are mixed in proportion to their tile counts, so each source is seen at the same
+fraction of its own tiles per epoch. Images overlapping the evaluation suite are held out at build time.
 See [pretraining_datasets.md](pretraining_datasets.md) for the full breakdown, licenses, and holdouts.
 
 ## Training
